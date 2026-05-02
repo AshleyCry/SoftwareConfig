@@ -1,0 +1,84 @@
+{
+  "backgroundColor": "#f8efbc",
+  "enableClock": true,
+  "clockFormat": "12h",
+  "enableDate": true,
+  "enableWeather": true,
+  "weatherLocationMode": "manual",
+  "manualWeatherLocation": {
+    "name": "上海",
+    "latitude": 31.2304,
+    "longitude": 121.4737
+  },
+  "enableSearch": true,
+  "searchEngine": "google",
+  "enableSearchSuggestions": true,
+  "enableDailyQuote": false,
+  "customDailyQuote": false,
+  "customDailyQuoteText": "",
+  "enableFavoriteManager": false,
+  "enableHistory": false,
+  "showBookmarks": true,
+  "bookmarkItems": [
+    {
+      "title": "YouTube",
+      "url": "https://www.youtube.com",
+      "backgroundColor": "#fdf8e4"
+    },
+    {
+      "title": "Bilibili",
+      "url": "https://www.bilibili.com",
+      "backgroundColor": "#fdf8e4"
+    },
+    {
+      "title": "Taobao",
+      "url": "https://www.taobao.com",
+      "backgroundColor": "#fdf8e4"
+    },
+    {
+      "title": "JD",
+      "url": "https://www.jd.com",
+      "backgroundColor": "#fdf8e4"
+    },
+    {
+      "title": "Zhihu",
+      "url": "https://www.zhihu.com",
+      "backgroundColor": "#fdf8e4"
+    },
+    {
+      "title": "Gcores",
+      "url": "https://www.gcores.com",
+      "backgroundColor": "#fdf8e4"
+    },
+    {
+      "title": "Steam",
+      "url": "https://www.steampowered.com",
+      "backgroundColor": "#fdf8e4"
+    },
+    {
+      "title": "Douban",
+      "url": "https://www.douban.com",
+      "backgroundColor": "#fdf8e4"
+    },
+    {
+      "title": "Baidu Map",
+      "url": "https://map.baidu.com",
+      "backgroundColor": "#fdf8e4"
+    },
+    {
+      "title": "Weibo",
+      "url": "https://www.weibo.com",
+      "backgroundColor": "#fdf8e4"
+    },
+    {
+      "title": "GitHub",
+      "url": "https://www.github.com",
+      "backgroundColor": "#fdf8e4"
+    },
+    {
+      "title": "Twitch",
+      "url": "https://www.twitch.tv",
+      "backgroundColor": "#fdf8e4"
+    }
+  ]
+}
